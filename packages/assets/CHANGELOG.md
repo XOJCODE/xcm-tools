@@ -1,5 +1,13 @@
 # Changelog
 
+## [14.7.1](https://github.com/paraspell/xcm-tools/compare/assets-v14.7.0...assets-v14.7.1) (2026-12-14)
+
+
+### Continuous Integration
+
+* **assets:** Update SDK assets 📋 ([6aae72f](https://github.com/paraspell/xcm-tools/commit/6aae72fca75e849510f95c41cca6441dee9d2a7a))
+* **swap:** Update swap assets 📋 ([6aae72f](https://github.com/paraspell/xcm-tools/commit/6aae72fca75e849510f95c41cca6441dee9d2a7a))
+
 ## [14.7.0](https://github.com/paraspell/xcm-tools/compare/assets-v14.6.0...assets-v14.7.0) (2026-12-11)
 
 
